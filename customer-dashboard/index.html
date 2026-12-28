@@ -381,6 +381,21 @@ main,.wrap,.he-dash-main{animation:he4dFade .55s ease backwards}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
  .card:hover,.he-card:hover,.pack:hover,.service:hover,.stat:hover,.he-dash-stat:hover,.tile:hover,.btn:hover,.he-btn:hover{transform:none!important}
 }
+
+/* mobile layout fixes */
+.he-pay-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+.he-pay-wrap .he-pay{min-width:520px}
+.price{overflow:visible!important;padding:4px 10px;border-radius:999px;color:#fff;display:inline-block;line-height:1.35;white-space:nowrap}
+.he-booking .price,.he-wish-card .price{padding:4px 11px}
+@media(max-width:820px){
+ .he-dash-bottomnav{display:flex!important;left:10px!important;right:10px!important;padding:8px 6px!important;gap:2px;justify-content:space-between!important}
+ .he-dash-bottomnav button{flex:1 1 0!important;min-width:0!important;padding:6px 2px!important;font-size:10px!important;color:#5F5A6B!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .he-dash-bottomnav button svg{width:19px!important;height:19px!important;flex:0 0 auto}
+ .he-dash-bottomnav button.active{color:#fff!important}
+ .he-card{padding:18px 16px;overflow:hidden}
+ .he-pay-wrap{margin:0 -4px;padding:0 4px}
+}
+@media(max-width:640px){.he-pay{display:table!important;white-space:normal}}
 </style></head><body>
 <div class="he-dash"><header class="he-topbar he-mobile-top"><div class="he-topbar-in"><span class="he-logo" role="img" aria-label="HarEvent"><img class="he-logo-mark" src="https://harevent-marketplace.vercel.app/logo.png" alt="HarEvent logo" style="width:52px;height:52px;object-fit:cover;object-position:top center;flex:0 0 52px"><span class="he-logo-word">HarEvent</span></span></div></header><div class="he-dash-shell">
 <aside class="he-dash-side">
@@ -431,11 +446,11 @@ main,.wrap,.he-dash-main{animation:he4dFade .55s ease backwards}
 <span class="rate">★ 4.7</span></div></div></div></div></section>
 
 <section class="he-card" id="payments"><div class="he-card-head"><h3>Payments</h3></div>
-<table class="he-pay"><thead><tr><th>Item</th><th>Date</th><th>Amount</th><th>Status</th></tr></thead><tbody>
+<div class="he-pay-wrap"><table class="he-pay"><thead><tr><th>Item</th><th>Date</th><th>Amount</th><th>Status</th></tr></thead><tbody>
 <tr><td>Imperial Palace — booking advance</td><td>20 Dec 2026</td><td class="amt">₹50,000</td><td><span class="he-pill ok">Paid</span></td></tr>
 <tr><td>Mayur Mandap — advance</td><td>22 Dec 2026</td><td class="amt">₹30,000</td><td><span class="he-pill ok">Paid</span></td></tr>
 <tr><td>Imperial Palace — balance</td><td>Due 30 Jan 2027</td><td class="amt">₹3,00,000</td><td><span class="he-pill wait">Pending</span></td></tr>
-</tbody></table></section>
+</tbody></table></div></section>
 </div>
 
 <div>
