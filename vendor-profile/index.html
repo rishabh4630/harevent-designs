@@ -136,6 +136,19 @@ section.card,.identity,.pricecard{scroll-margin-top:92px}
  .dialog{padding:22px 18px}.modal{padding:14px}
  input[type="date"]{-webkit-appearance:none;appearance:none}
 }
+
+/* final mobile header fix */
+@media(max-width:640px){
+ .wrap,.sticky-inner{width:calc(100% - 24px)!important;max-width:100%}
+ nav{justify-content:flex-start!important;overflow:visible}
+ .logo{font-size:28px!important;white-space:nowrap!important;color:#2a0f14!important;flex:0 0 auto}
+ .navlinks{display:none!important}
+ .hero,.layout{grid-template-columns:minmax(0,1fr)!important}
+ .gallery,.card,.identity,.pricecard{max-width:100%!important}
+ .drapes{display:none!important}
+ .price{padding:16px!important}.price strong{font-size:30px!important}
+ .sticky-inner{gap:12px!important}
+}
 </style></head><body>
 
 <div class="stickybar" id="stickybar"><div class="sticky-inner">
