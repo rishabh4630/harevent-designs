@@ -1,0 +1,230 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vendor Profile Preview — HarEvent</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Poppins,Arial,sans-serif;color:#2a0f14;background:linear-gradient(180deg,#fffdfc,#fff6f3)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1380px,calc(100% - 48px));margin:auto}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font:700 30px Georgia,serif}.logo b{color:#d4145a}.navlinks{display:flex;gap:30px;font-size:14px;font-weight:600;color:#5b3a46}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:24px}
+.gallery{height:500px;border-radius:24px;position:relative;overflow:hidden;background:
+ radial-gradient(circle at 18% 18%,rgba(255,255,255,.85) 0 5%,transparent 6%),
+ radial-gradient(circle at 82% 22%,rgba(255,214,165,.9) 0 7%,transparent 8%),
+ linear-gradient(160deg,#5b1730 0%,#a4134d 42%,#ff7628 100%);box-shadow:0 24px 55px rgba(65,22,40,.18)}
+.gallery:before{content:"";position:absolute;inset:auto -10% -28% -10%;height:55%;background:radial-gradient(ellipse at center,rgba(255,225,190,.95),rgba(255,225,190,0) 68%)}
+.arch{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:46%;height:78%;border:14px solid rgba(255,236,205,.9);border-bottom:0;border-radius:999px 999px 0 0}
+.lights{position:absolute;top:54px;left:6%;right:6%;display:flex;justify-content:space-between;color:#ffe9b8;font-size:22px;text-shadow:0 0 18px #ffb347}
+.badge{position:absolute;top:20px;left:20px;background:rgba(255,255,255,.96);padding:10px 14px;border-radius:999px;font-size:12px;font-weight:800;color:#8a5a16;box-shadow:0 10px 24px rgba(0,0,0,.16)}
+.thumbs{position:absolute;left:20px;right:20px;bottom:18px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.thumbs i{height:64px;border-radius:14px;border:2px solid rgba(255,255,255,.75);background:linear-gradient(135deg,rgba(255,255,255,.35),rgba(255,255,255,.08))}
+.card{background:#fff;border:1px solid #efe4e8;border-radius:24px;padding:24px;box-shadow:0 20px 48px rgba(65,22,40,.08);position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,#d4145a,#ff7628)}
+h1{font:700 34px/1.15 Georgia,serif;margin:4px 0 12px}.loc{display:flex;gap:10px;align-items:center;flex-wrap:wrap;color:#7a4351;font-size:13px;font-weight:600}
+.pill{padding:6px 12px;border:1px solid #f6dde5;background:#fff5f8;border-radius:999px}.rating{color:#8a5a16;font-weight:800}
+.price{margin:18px 0;padding:18px;border-radius:18px;background:linear-gradient(135deg,#d4145a,#ff7628);color:#fff;box-shadow:0 16px 32px rgba(212,20,90,.24)}
+.price small{display:block;text-transform:uppercase;letter-spacing:1.5px;font-weight:800;opacity:.88}.price strong{font-size:38px}.price span{float:right;background:rgba(255,255,255,.2);padding:5px 11px;border-radius:999px;font-size:12px;font-weight:700}
+.meta,.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.meta span,.chips span{padding:7px 12px;border:1px solid #f2e3e9;background:#fff7fa;border-radius:999px;font-size:12.5px;font-weight:700;color:#5b3a46}
+.meta .primary{background:linear-gradient(90deg,#d4145a,#ff7628);color:#fff;border:0}.meta .gold{background:#fff8e6;border-color:#f3d98b;color:#8a5a16}
+.label{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:#a08c94;font-weight:800;margin-top:14px}
+.actions{display:grid;grid-template-columns:1.25fr .9fr;gap:10px;margin-top:18px}
+.btn{border:0;border-radius:13px;padding:15px;font:700 14px Poppins,Arial;cursor:pointer}.primary-btn{background:linear-gradient(90deg,#d4145a,#ff7628);color:#fff;box-shadow:0 12px 24px rgba(212,20,90,.22)}
+.secondary{background:#fff;border:1px solid #e9d5dc;color:#2a0f14}
+.icons{display:flex;justify-content:center;gap:12px;margin-top:18px}.icons button{width:46px;height:46px;border-radius:50%;border:1px solid #efdfe5;background:#fff;color:#d4145a;font-size:19px;font-weight:800;cursor:pointer;box-shadow:0 8px 18px rgba(65,22,40,.08)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:24px;margin:28px 0 64px;align-items:start}
+section.card{margin-bottom:22px}section.card:before{display:none}
+.eyebrow{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#d4145a;font-weight:800}
+h2{font:700 30px Georgia,serif;margin:6px 0 12px}h3{margin:0 0 8px}p{color:#6b5b62;line-height:1.75;font-size:14.5px}
+.media{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.tile{height:150px;border-radius:18px;position:relative;overflow:hidden;color:#fff;font-weight:800;display:flex;align-items:flex-end;padding:14px}
+.t1{background:linear-gradient(140deg,#7b1e4d,#ff7628)}.t2{background:linear-gradient(140deg,#3d2c5f,#d4145a)}.t3{background:linear-gradient(140deg,#8a5a16,#ffb347)}.t4{background:linear-gradient(140deg,#173f35,#3e9a5f)}
+.tabs{display:flex;gap:8px;margin-bottom:16px}.tabs span{padding:9px 15px;border-radius:999px;border:1px solid #f0e2e6;font-size:13px;font-weight:700}.tabs .on{background:#d4145a;color:#fff;border-color:#d4145a}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.service{padding:18px;border:1px solid #f2e3e9;border-radius:18px;background:#fffafb;font-weight:700}.service small{display:block;color:#d4145a;margin-bottom:8px}
+.packages{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.pack{border:1px solid #f0e2e6;border-radius:20px;padding:20px;background:#fff}.pack.hot{border:2px solid #d4145a;box-shadow:0 18px 36px rgba(212,20,90,.14)}
+.pack strong{font-size:26px;color:#d4145a}.pack ul{padding-left:18px;color:#6b5b62;line-height:1.9;font-size:13.5px}.tag{display:inline-block;background:#fff1f5;color:#d4145a;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:800}
+.side{position:sticky;top:20px;display:grid;gap:18px}.check{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px;color:#5b3a46;font-size:14px}.check li{display:flex;align-items:center;gap:10px}.check-icon{width:30px;height:30px;flex:0 0 30px;display:grid;place-items:center;border:1px solid #d9ecdf;border-radius:9px;background:#eaf6ee;color:#2f7d4f}.check-icon svg{width:17px;height:17px}
+.modal{position:fixed;inset:0;z-index:10;display:none;place-items:center;padding:20px;background:rgba(26,13,18,.58);backdrop-filter:blur(4px)}
+.modal.open{display:grid}.dialog{width:min(560px,100%);max-height:92vh;overflow:auto;background:#fff;border-radius:24px;padding:28px;position:relative;box-shadow:0 30px 80px rgba(0,0,0,.3)}
+.close{position:absolute;top:16px;right:16px;width:38px;height:38px;border-radius:50%;border:1px solid #f0e2e6;background:#fff;font-size:18px;cursor:pointer}
+.dialog h2{font-family:Poppins,Arial;font-size:24px}.vendorbox{background:#fff7fa;border:1px solid #f2e3e9;border-radius:14px;padding:12px 14px;margin:14px 0}
+.vendorbox small{display:block;text-transform:uppercase;letter-spacing:1px;color:#a08c94;font-weight:800}.field{margin:13px 0}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}
+.field input,.field select{width:100%;padding:13px 15px;border:1px solid #ead8dc;border-radius:13px;font:inherit;background:#fff}.note{font-size:12px;color:#8a727c}
+.submit{width:100%;margin-top:16px}
+@media(max-width:900px){.hero,.layout{grid-template-columns:1fr}.packages,.services{grid-template-columns:1fr}.media{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
+
+/* premium attractive layer */
+body{background:radial-gradient(900px 420px at 12% -80px,rgba(212,20,90,.16),transparent 60%),radial-gradient(800px 400px at 88% -60px,rgba(255,118,40,.16),transparent 60%),linear-gradient(180deg,#fff8f4,#fffdfb 45%,#fff6f1)}
+.gallery{border:1px solid rgba(201,151,47,.5);box-shadow:0 30px 70px rgba(61,10,30,.30),0 0 0 6px rgba(255,255,255,.65),0 0 0 7px rgba(201,151,47,.35)}
+.drapes{position:absolute;inset:0;background:linear-gradient(90deg,rgba(61,10,30,.85) 0 7%,transparent 16% 84%,rgba(61,10,30,.85) 93% 100%),linear-gradient(180deg,rgba(61,10,30,.55),transparent 26%)}
+.garland{position:absolute;top:-6px;left:4%;right:4%;height:120px;background-image:radial-gradient(circle at 10px 10px,#ffb347 7px,#ff7628 8px,transparent 9px),radial-gradient(circle at 34px 26px,#ffd166 6px,#e85d04 7px,transparent 8px),radial-gradient(circle at 58px 10px,#ff8fa3 6px,#d4145a 7px,transparent 8px);background-size:72px 56px;background-repeat:repeat-x;opacity:.95;filter:drop-shadow(0 6px 8px rgba(0,0,0,.25))}
+.lanterns{position:absolute;top:86px;left:9%;right:9%;display:flex;justify-content:space-between}
+.lanterns i{width:26px;height:38px;border-radius:46% 46% 52% 52%;background:radial-gradient(circle at 50% 42%,#fff3c4,#ffb347 58%,#e85d04);box-shadow:0 0 34px 10px rgba(255,179,71,.55)}
+.arch{border-color:rgba(255,226,170,.95);box-shadow:0 0 0 10px rgba(212,20,90,.18),inset 0 0 70px rgba(255,214,165,.35)}
+.floor{position:absolute;left:0;right:0;bottom:0;height:23%;background:linear-gradient(180deg,transparent,rgba(61,10,30,.55)),repeating-linear-gradient(90deg,rgba(255,233,184,.14) 0 2px,transparent 2px 90px)}
+.caption{position:absolute;left:20px;bottom:96px;z-index:3;color:#fff;background:rgba(61,10,30,.45);backdrop-filter:blur(8px);border:1px solid rgba(255,233,184,.45);padding:10px 16px;border-radius:999px;font-size:13px;font-weight:700}
+.badge{background:linear-gradient(135deg,#fff8e6,#ffe9b8);border:1px solid #f3d98b;z-index:3}
+.thumbs i{background:linear-gradient(140deg,rgba(255,214,165,.75),rgba(212,20,90,.45));backdrop-filter:blur(3px)}
+.card{border-radius:26px;border-color:rgba(212,20,90,.12);background:linear-gradient(170deg,#fff,#fffaf7);box-shadow:0 26px 58px rgba(61,10,30,.12);transition:transform .3s ease,box-shadow .3s ease}
+section.card:hover{transform:translateY(-3px);box-shadow:0 32px 66px rgba(61,10,30,.15)}
+h1{background:linear-gradient(92deg,#2a0f14 55%,#8f0f42);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.price{position:relative;overflow:hidden;background:linear-gradient(120deg,#4a0d24,#d4145a 52%,#ff7628);box-shadow:0 20px 42px rgba(143,15,66,.35)}
+.price:after{content:"";position:absolute;top:-60%;left:-35%;width:42%;height:220%;transform:rotate(18deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);animation:shine 3.6s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-35%}85%,100%{left:115%}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0 4px}
+.stat{background:linear-gradient(160deg,#fff,#fff5f8);border:1px solid rgba(212,20,90,.12);border-radius:20px;padding:18px;text-align:center;box-shadow:0 16px 38px rgba(61,10,30,.09)}
+.stat strong{display:block;font:700 26px Georgia,serif;color:#8f0f42}.stat span{font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#8a727c}
+.eyebrow{display:inline-flex;align-items:center;gap:8px}.eyebrow:before{content:"";width:26px;height:2px;background:linear-gradient(90deg,#c9972f,#ff7628);border-radius:2px}
+.tile{box-shadow:inset 0 -46px 46px rgba(61,10,30,.35),0 14px 30px rgba(61,10,30,.16)}
+.service{transition:transform .25s ease,box-shadow .25s ease}.service:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(61,10,30,.13)}
+.pack{position:relative;transition:transform .25s ease,box-shadow .25s ease}.pack:hover{transform:translateY(-5px);box-shadow:0 24px 50px rgba(61,10,30,.15)}
+.pack.hot{background:linear-gradient(170deg,#fff5f8,#fff);transform:scale(1.03)}
+.pack.hot:before{content:"MOST POPULAR";position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,#d4145a,#ff7628);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:1px;padding:6px 14px;border-radius:999px;box-shadow:0 10px 22px rgba(212,20,90,.35);white-space:nowrap}
+.icons button:nth-child(2){color:#1da851}.icons button:nth-child(4){color:#c13584}.icons button:nth-child(5){color:#1877f2}
+.dialog{border-top:6px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#d4145a,#ff7628,#c9972f) border-box}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.pack.hot{transform:none}}
+
+/* WedMeGood-style layout */
+.hero{align-items:start}
+.hero-left{display:flex;flex-direction:column;gap:20px;min-width:0}
+.gallery{height:520px}
+.identity{padding:26px 28px;display:flex;flex-direction:column;gap:4px}
+.identity h1{font-size:38px}
+.rail{position:sticky;top:88px;display:flex;flex-direction:column;gap:18px}
+.pricecard{padding:22px}
+.pricecard .price{margin:0 0 14px}
+.pricecard .actions{margin-top:0}
+.inline-form{padding:24px}
+.inline-form h2{font-family:Poppins,Arial;font-size:23px;margin:0 0 4px}
+.inline-form .field{margin:11px 0}
+.stickybar{position:fixed;inset:0 0 auto;z-index:20;transform:translateY(-110%);transition:transform .35s ease;
+ background:rgba(255,253,252,.93);backdrop-filter:blur(14px);border-bottom:1px solid rgba(212,20,90,.16);
+ box-shadow:0 18px 44px rgba(61,10,30,.16)}
+.stickybar.visible{transform:translateY(0)}
+.sticky-inner{width:min(1380px,calc(100% - 48px));margin:auto;padding:12px 0;display:flex;align-items:center;gap:28px}
+.sticky-vendor{margin-right:auto;display:flex;flex-direction:column;gap:2px;min-width:0}
+.sticky-vendor strong{font:700 20px Georgia,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sticky-vendor span{font-size:12.5px;font-weight:600;color:#8a727c}
+.sticky-price{text-align:right;display:flex;flex-direction:column}
+.sticky-price small{font-size:10.5px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#8a727c}
+.sticky-price strong{font-size:25px;line-height:1.1;color:#8f0f42}
+.sticky-btn{padding:14px 28px;border-radius:14px;font-size:15px}
+@media(max-width:900px){.rail{position:static}.gallery{height:420px}.sticky-price{display:none}.sticky-btn{white-space:nowrap;padding:12px 16px}.sticky-vendor strong{font-size:16px}.sticky-vendor span{font-size:11px}}
+
+/* verified badge icon */
+.badge{display:flex;align-items:center;gap:7px}.verified-icon{width:18px;height:18px;flex:0 0 auto}.meta .gold{display:inline-flex;align-items:center;gap:6px}.verified-heading{display:flex;align-items:center;gap:10px}.verified-heading .verified-icon{width:34px;height:34px}
+</style></head><body>
+
+<div class="stickybar" id="stickybar"><div class="sticky-inner">
+ <div class="sticky-vendor"><strong>Sample Vendor Studio</strong><span>★ 4.9 (128 reviews) · ⌖ Lucknow, Uttar Pradesh</span></div>
+ <div class="sticky-price"><small>Minimum price</small><strong>₹45,000</strong></div>
+ <button class="btn primary-btn sticky-btn" onclick="openModal()">➤ Send Inquiry</button>
+</div></div>
+<div class="wrap">
+<nav><div class="logo">Har<b>Event</b></div><div class="navlinks"><span>Vendors</span><span>Venues</span><span>Categories</span><span>Login</span></div></nav>
+
+<header class="hero">
+ <div class="hero-left">
+  <div class="gallery"><div class="drapes"></div><div class="garland"></div><div class="lanterns"><i></i><i></i><i></i><i></i><i></i></div><div class="lights"><span>✦</span><span>✦</span><span>✦</span><span>✦</span><span>✦</span><span>✦</span><span>✦</span></div><div class="arch"></div>
+  <div class="floor"></div><div class="caption">✦ Wedding stories · Lucknow</div><div class="badge"><svg class="verified-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" fill="#f2c94c" stroke="#7a5410" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="#5f3d08" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Gold Verified Vendor</div>
+  <div class="thumbs"><i></i><i></i><i></i><i></i><i></i></div></div>
+
+  <div class="card identity">
+   <div class="eyebrow">Vendor Profile</div>
+   <h1>Sample Vendor Studio</h1>
+   <div class="loc"><span class="pill">⌖ Lucknow, Uttar Pradesh</span><span class="rating">★ 4.9 (128 reviews)</span></div>
+   <div class="meta"><span class="primary">Wedding Photography</span><span>◷ 8 years experience</span><span class="gold"><svg class="verified-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" fill="#f2c94c" stroke="#7a5410" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="#5f3d08" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Gold Verified</span></div>
+   <div class="label">Subcategories</div>
+   <div class="chips"><span>Candid Photography</span><span>Cinematography</span><span>Pre-Wedding Shoot</span></div>
+   <div class="label">Specialises in</div>
+   <div class="chips"><span>Weddings</span><span>Receptions</span><span>Engagements</span></div>
+   <div class="icons" style="justify-content:flex-start" aria-label="Contact icons only">
+    <button title="Mobile">☎</button><button title="WhatsApp">◉</button><button title="Website">◎</button><button title="Instagram">▣</button><button title="Facebook">f</button>
+   </div>
+  </div>
+ </div>
+
+ <div class="rail">
+  <div class="card pricecard">
+   <div class="price"><small>Minimum price</small><strong>₹45,000</strong><span>Serving Lucknow</span></div>
+   <div class="actions"><button class="btn primary-btn" onclick="openModal()">➤ Send Inquiry</button><button class="btn secondary">▦ Check availability</button></div>
+  </div>
+
+  <form class="card inline-form" onsubmit="event.preventDefault()">
+   <div class="eyebrow">Interested in this vendor?</div>
+   <h2>Send an Enquiry</h2>
+   <p style="margin:0">Share your event details. The vendor will get back to you soon.</p>
+   <div class="vendorbox"><small>Enquiring Vendor</small><strong>Sample Vendor Studio</strong></div>
+   <div class="field"><label>Customer Name *</label><input placeholder="Enter your full name"></div>
+   <div class="field"><label>Mobile Number *</label><input placeholder="Enter your mobile number"><span class="note">OTP-verified mobile number</span></div>
+   <div class="field"><label>Email Address (Optional)</label><input placeholder="Enter your email address"></div>
+   <div class="field"><label>Event Type *</label><select><option>Select event type</option><option>Wedding</option><option>Birthday</option><option>Corporate Event</option></select></div>
+   <div class="field"><label>Event Date *</label><input type="date"></div>
+   <div class="field"><label>Estimated Budget *</label><select><option>Select your budget</option><option>₹50,000 – ₹1,00,000</option><option>₹1,00,000+</option></select></div>
+   <button class="btn primary-btn submit">Submit Enquiry →</button>
+   <p class="note" style="text-align:center">Your information will be shared with the selected vendor.</p>
+  </form>
+ </div>
+</header>
+
+<div class="stats"><div class="stat"><strong>4.9 ★</strong><span>128 reviews</span></div><div class="stat"><strong>8 years</strong><span>Experience</span></div><div class="stat"><strong>Gold</strong><span>Verified vendor</span></div><div class="stat"><strong>₹45,000</strong><span>Starting price</span></div></div><div class="layout"><main>
+ <section class="card"><div class="eyebrow">Overview</div><h2>About our business</h2>
+ <p>Sample Vendor Studio creates premium wedding stories with candid photography, cinematic films and a calm, detail-led team. Every celebration is planned around your rituals, family moments and the emotions you will want to relive for years.</p>
+ <div class="chips"><span>Wedding Photography</span><span>Lucknow</span><span>8 years experience</span></div></section>
+
+ <section class="card"><div class="eyebrow">Gallery</div><h2>Photos, videos &amp; brochures</h2>
+ <div class="tabs"><span class="on">All media</span><span>Photos</span><span>Videos</span><span>Brochures</span></div>
+ <div class="media"><div class="tile t1">▣ Wedding album</div><div class="tile t2">▶ Highlight film</div><div class="tile t3">▣ Reception</div><div class="tile t4">▤ Brochure.pdf</div></div></section>
+
+ <section class="card"><div class="eyebrow">Services &amp; Facilities</div><h2>Vendor services</h2>
+ <div class="services">
+  <div class="service"><small>01</small>Candid Photography</div><div class="service"><small>02</small>Traditional Photography</div><div class="service"><small>03</small>Cinematography</div>
+  <div class="service"><small>04</small>Pre-Wedding Shoot</div><div class="service"><small>05</small>Drone Coverage</div><div class="service"><small>06</small>Premium Album</div>
+ </div></section>
+
+ <section class="card"><div class="eyebrow">Packages &amp; Pricing</div><h2>Choose your package</h2>
+ <div class="packages">
+  <article class="pack"><span class="tag">SILVER</span><h3>Essential</h3><strong>₹45,000</strong><ul><li>1 photographer</li><li>Edited photos</li><li>Online gallery</li></ul></article>
+  <article class="pack hot"><span class="tag">GOLD · POPULAR</span><h3>Premium</h3><strong>₹85,000</strong><ul><li>Photo + film team</li><li>Teaser &amp; highlight</li><li>Premium album</li></ul></article>
+  <article class="pack"><span class="tag">PLATINUM</span><h3>Royal</h3><strong>₹1,50,000</strong><ul><li>Full crew + drone</li><li>Same-day teaser</li><li>Luxury album set</li></ul></article>
+ </div><p>Packages can be tailored to your celebration. Final pricing is confirmed after your enquiry.</p></section>
+</main>
+
+<aside class="side">
+ <section class="card"><div class="eyebrow">Verified Vendor</div><h2 class="verified-heading"><svg class="verified-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" fill="#f2c94c" stroke="#7a5410" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="#5f3d08" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Gold Verified</h2>
+ <p>Badge shown according to the vendor’s HarEvent package.</p>
+ <ul class="check">
+  <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></span>Business verified</li>
+  <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>Contact verified</li>
+  <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></svg></span>Photos verified</li>
+  <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12"/><path d="M6 8h12"/><path d="m6 13 8.5 8"/><path d="M6 13h3"/><path d="M9 13c6.667 0 6.667-10 0-10"/></svg></span>Pricing verified</li>
+ </ul></section>
+ <section class="card"><div class="eyebrow">Interested?</div><h2>Send an Inquiry</h2>
+ <p>Share your event details with this vendor. The vendor will get back to you soon.</p>
+ <button class="btn primary-btn" style="width:100%" onclick="openModal()">➤ Send Inquiry</button>
+ <p class="note">Your information will be shared with the selected vendor.</p></section>
+</aside></div>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Send an enquiry">
+ <form class="dialog" onsubmit="event.preventDefault();closeModal()">
+  <button type="button" class="close" onclick="closeModal()" aria-label="Close">×</button>
+  <h2>Send an Enquiry</h2><p>Share your event details with this vendor. The vendor will get back to you soon.</p>
+  <div class="vendorbox"><small>Enquiring Vendor</small><strong>Sample Vendor Studio</strong></div>
+  <h3>Customer Details</h3>
+  <div class="field"><label>Customer Name *</label><input placeholder="Enter your full name"></div>
+  <div class="field"><label>Mobile Number *</label><input placeholder="Enter your mobile number"><span class="note">OTP-verified mobile number</span></div>
+  <div class="field"><label>Email Address (Optional)</label><input placeholder="Enter your email address"></div>
+  <h3>Event Requirements</h3>
+  <div class="field"><label>Event Type *</label><select><option>Select event type</option><option>Wedding</option><option>Birthday</option><option>Corporate Event</option></select></div>
+  <div class="field"><label>Event Date *</label><input type="date"></div>
+  <div class="field"><label>Estimated Budget *</label><select><option>Select your budget</option><option>₹50,000 – ₹1,00,000</option><option>₹1,00,000+</option></select></div>
+  <button class="btn primary-btn submit">Submit Enquiry →</button>
+  <p class="note" style="text-align:center">Your information will be shared with the selected vendor.</p>
+ </form>
+</div>
+<script>
+function openModal(){document.getElementById('modal').classList.add('open')}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+const q=new URLSearchParams(location.search);
+function onScroll(){document.getElementById('stickybar').classList.toggle('visible',window.scrollY>560||q.get('sticky')==='1')}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+if(q.get('popup')==='1')openModal();
+if(q.get('scroll'))window.scrollTo(0,parseInt(q.get('scroll')));
+</script></body></html>
