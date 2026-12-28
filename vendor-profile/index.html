@@ -301,6 +301,31 @@ a{color:var(--he-pink-deep);font-weight:700}
 /* wordmark + hero contrast fix */
 .he-logo-word{background:linear-gradient(90deg,#D4145A,#FF7628)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;font-weight:800!important;opacity:1!important}
 h1,h2{color:#26233C!important}
+
+/* ===== no-overlap fix: web + phone ===== */
+html,body{overflow-x:clip!important;max-width:100%!important}
+*,*::before,*::after{box-sizing:border-box}
+img,svg,video{max-width:100%}
+
+/* price shine behind text, never covering it */
+.price{position:relative!important;overflow:hidden!important;display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:6px 10px!important}
+.price::after,.price:after{z-index:0!important;pointer-events:none!important;opacity:.45}
+.price>*{position:relative!important;z-index:2!important}
+.price small{flex:1 1 100%!important}
+.price strong{flex:0 1 auto!important;min-width:0!important}
+.price span{float:none!important;margin-left:auto!important;flex:0 0 auto!important;white-space:nowrap!important}
+@media(max-width:420px){.price span{margin-left:0!important}}
+/* modal above every header/sticky bar */
+.he-topbar{z-index:30!important}
+.stickybar{z-index:40!important}
+.modal{z-index:1000!important;padding:84px 16px 24px!important;align-items:start!important}
+.modal.open{display:grid!important}
+.dialog{position:relative!important;z-index:1001!important;margin:0 auto!important;max-height:calc(100dvh - 108px)!important}
+.dialog .close{z-index:5!important}
+.dialog h2{padding-right:48px!important}
+section.card,.identity,.pricecard{scroll-margin-top:96px!important}
+@media(max-width:900px){.hero,.layout{grid-template-columns:minmax(0,1fr)!important}}
+@media(min-width:901px){.hero{grid-template-columns:minmax(0,1fr) 440px!important}.layout{grid-template-columns:minmax(0,1fr) 360px!important}}
 </style></head><body>
 
 <div class="stickybar" id="stickybar"><div class="sticky-inner">

@@ -508,6 +508,48 @@ a{color:var(--he-pink-deep);font-weight:700}
 /* wordmark + hero contrast fix */
 .he-logo-word{background:linear-gradient(90deg,#D4145A,#FF7628)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;font-weight:800!important;opacity:1!important}
 h1,h2{color:#26233C!important}
+
+/* ===== no-overlap fix: web + phone ===== */
+html,body{overflow-x:clip!important;max-width:100%!important}
+*,*::before,*::after{box-sizing:border-box}
+img,svg,video{max-width:100%}
+
+/* bottom nav never covers content */
+@media(max-width:900px){
+ .he-dash-main{padding-bottom:132px!important}
+ html{scroll-padding-bottom:132px!important}
+ section[id],.he-card{scroll-margin-top:92px!important;scroll-margin-bottom:132px!important}
+ .he-dash-bottomnav{z-index:60!important}
+ .he-dash-side{display:none!important}
+}
+@media(min-width:901px){
+ .he-dash-side{display:block!important}
+ .he-dash-bottomnav{display:none!important}
+ .he-dash-shell{grid-template-columns:272px minmax(0,1fr)!important}
+}
+/* payments: amount + status never wrap mid-number/badge */
+.he-pay{table-layout:fixed!important;width:100%!important}
+.he-pay th:nth-child(1),.he-pay td:nth-child(1){width:34%}
+.he-pay th:nth-child(2),.he-pay td:nth-child(2){width:22%}
+.he-pay th:nth-child(3),.he-pay td:nth-child(3){width:22%}
+.he-pay th:nth-child(4),.he-pay td:nth-child(4){width:22%}
+.he-pay th:nth-child(3),.he-pay td:nth-child(3),.he-pay th:nth-child(4),.he-pay td:nth-child(4){white-space:nowrap!important;word-break:normal!important;overflow-wrap:normal!important}
+.he-pay td.amt{white-space:nowrap!important}
+.he-pay .he-pill{white-space:nowrap!important;margin-top:0!important}
+.he-pay th:nth-child(1),.he-pay td:nth-child(1),.he-pay th:nth-child(2),.he-pay td:nth-child(2){white-space:normal!important;word-break:normal!important;overflow-wrap:break-word!important}
+@media(max-width:640px){
+ .he-pay{font-size:11.5px!important}
+ .he-pay th,.he-pay td{padding:8px 4px!important}
+ .he-pay th{font-size:9.5px!important;letter-spacing:.4px!important}
+ .he-pay .he-pill{padding:3px 7px!important;font-size:10.5px!important}
+}
+/* messages: timestamp + unread dot fully inside card */
+.he-msg{display:flex!important;align-items:flex-start!important;gap:10px!important;width:100%!important;max-width:100%!important;padding-right:4px!important;overflow:visible!important}
+.he-msg>div{min-width:0!important;flex:1 1 auto!important}
+.he-msg h4{display:flex!important;align-items:baseline!important;gap:8px!important;min-width:0!important}
+.he-msg h4 time{flex:0 0 auto!important;margin-left:auto!important;white-space:nowrap!important;padding-right:2px!important}
+.he-msg .unread{flex:0 0 9px!important;margin-right:2px!important}
+.he-card{overflow:visible!important}
 </style></head><body>
 <div class="he-dash"><header class="he-topbar he-mobile-top"><div class="he-topbar-in"><span class="he-logo" role="img" aria-label="HarEvent"><img class="he-logo-mark" src="https://harevent-marketplace.vercel.app/logo.png" alt="HarEvent logo" style="width:52px;height:52px;object-fit:cover;object-position:top center;flex:0 0 52px"><span class="he-logo-word">HarEvent</span></span></div></header><div class="he-dash-shell">
 <aside class="he-dash-side">
