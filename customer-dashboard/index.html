@@ -2,8 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HarEvent — Customer Dashboard</title>
-<style>/* HarEvent — Customer Dashboard */
-@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap");
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"><style>/* HarEvent — Customer Dashboard */
 
 .he-dash {
   --he-pink: #d4145a;
@@ -288,10 +287,41 @@ section[id]{scroll-margin-top:18px}
 .he-card.flash{box-shadow:0 0 0 2px rgba(212,20,90,.45),0 10px 26px rgba(65,22,40,.08)}
 .he-dash-nav button,.he-dash-bottomnav button{cursor:pointer}
 @media(max-width:640px){.he-pay{display:block;overflow-x:auto;white-space:nowrap}}
+
+/* HarEvent main-website match */
+.he-logo{display:inline-flex;align-items:center;gap:10px;flex:0 0 auto;white-space:nowrap;line-height:1}
+.he-logo-mark{width:44px;height:44px;flex:0 0 44px;display:block}
+.he-logo-word{font-family:"Playfair Display",Georgia,serif;font-size:29px;font-weight:700;letter-spacing:.2px;background:linear-gradient(90deg,#D4145A,#FF7628);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.he-topbar{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid #F6D9CE}
+.he-topbar-in{max-width:1380px;margin:auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+@media(max-width:640px){.he-logo-mark{width:38px;height:38px;flex-basis:38px}.he-logo-word{font-size:25px}.he-topbar-in{padding:8px 14px}}
+
+.he-dash{--he-ink:#26233C;--he-muted:#5F5A6B;--he-line:#F6D9CE;--he-pink-soft:#FDE7EF;background:linear-gradient(180deg,#FEF0E1 0,#fff 520px)!important;color:#5F5A6B}
+.he-dash h1,.he-dash h2,.he-dash h3,.he-dash h4{color:#26233C}
+.he-dash-hero h2{color:#fff!important}
+.he-card,.he-dash-stat,.he-wish-card{border-color:#F6D9CE!important;background:#fff}
+.he-btn{background:linear-gradient(90deg,#D4145A,#FF7628)!important;color:#fff!important;font-weight:700;border-radius:14px}
+.he-btn.light{background:#fff!important;color:#D4145A!important}
+.he-btn.ghost{background:#fff!important;border:1.5px solid #D4145A!important;color:#D4145A!important}
+.he-pill.done{background:#FDE7EF!important;color:#D4145A!important}
+.he-dash-side{background:#fff!important;color:#26233C;border-right:1px solid #F6D9CE}
+.he-dash-user{border-color:#F6D9CE!important;background:#FEF0E1!important;color:#26233C}
+.he-dash-user small{color:#5F5A6B!important}
+.he-dash-gold{background:#FDE7EF!important;color:#D4145A!important}
+.he-dash-nav button{color:#5F5A6B!important}
+.he-dash-nav button:hover{background:#FFF0F3!important;color:#D4145A!important}
+.he-dash-nav button.active{background:linear-gradient(90deg,#D4145A,#FF7628)!important;color:#fff!important}
+.he-dash-nav .count{background:#FDE7EF;color:#D4145A}
+.he-dash-nav button.active .count{background:rgba(255,255,255,.25);color:#fff}
+.he-dash-side-foot{border-top-color:#F6D9CE!important}
+.he-dash-side-foot p{color:#5F5A6B!important}
+.he-dash-logo small{display:block;margin-top:4px;font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:2.2px;text-transform:uppercase;color:#5F5A6B}
+@media(max-width:900px){.he-dash-side{display:none}}
+.he-mobile-top{display:none}@media(max-width:900px){.he-mobile-top{display:block}}
 </style></head><body>
-<div class="he-dash"><div class="he-dash-shell">
+<div class="he-dash"><header class="he-topbar he-mobile-top"><div class="he-topbar-in"><span class="he-logo" role="img" aria-label="HarEvent"><svg class="he-logo-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="heGradM" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D4145A"/><stop offset="1" stop-color="#FF7628"/></linearGradient></defs><circle cx="24" cy="24" r="21.5" fill="none" stroke="url(#heGradM)" stroke-width="2"/><text x="24" y="31" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="19" font-weight="700" fill="url(#heGradM)">HE</text></svg><span class="he-logo-word">HarEvent</span></span></div></header><div class="he-dash-shell">
 <aside class="he-dash-side">
-<div class="he-dash-logo">Har<span>Event</span><small>Plan • Book • Celebrate</small></div>
+<div class="he-dash-logo"><span class="he-logo" role="img" aria-label="HarEvent"><svg class="he-logo-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="heGradC" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D4145A"/><stop offset="1" stop-color="#FF7628"/></linearGradient></defs><circle cx="24" cy="24" r="21.5" fill="none" stroke="url(#heGradC)" stroke-width="2"/><text x="24" y="31" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="19" font-weight="700" fill="url(#heGradC)">HE</text></svg><span class="he-logo-word">HarEvent</span></span><small>Plan • Book • Celebrate</small></div>
 <div class="he-dash-user"><div class="he-dash-avatar">PS</div>
 <div><b>Priya Sharma</b><small>Pune</small><br><span class="he-dash-gold">★ Gold Member</span></div></div>
 <nav class="he-dash-nav"><button class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Overview</button><button class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm0 5h14M8 3v4M16 3v4"/></svg>My Bookings<span class="count">3</span></button><button class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z M4 7l8 6 8-6"/></svg>My Enquiries<span class="count">2</span></button><button class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 11C19 15.4 12 20 12 20z"/></svg>Wishlist</button><button class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Messages<span class="count">2</span></button><button class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v11H3z M3 10h18"/></svg>Payments</button><button class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-7 8c1.2-3.2 3.8-5 7-5s5.8 1.8 7 5"/></svg>Profile Settings</button></nav>

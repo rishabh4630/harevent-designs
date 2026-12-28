@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vendor Profile Preview — HarEvent</title>
-<style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
 *{box-sizing:border-box}body{margin:0;font-family:Poppins,Arial,sans-serif;color:#2a0f14;background:linear-gradient(180deg,#fffdfc,#fff6f3)}
 a{color:inherit;text-decoration:none}.wrap{width:min(1380px,calc(100% - 48px));margin:auto}
 nav{height:72px;display:flex;align-items:center;justify-content:space-between}
@@ -149,6 +149,29 @@ section.card,.identity,.pricecard{scroll-margin-top:92px}
  .price{padding:16px!important}.price strong{font-size:30px!important}
  .sticky-inner{gap:12px!important}
 }
+
+/* HarEvent main-website match */
+.he-logo{display:inline-flex;align-items:center;gap:10px;flex:0 0 auto;white-space:nowrap;line-height:1}
+.he-logo-mark{width:44px;height:44px;flex:0 0 44px;display:block}
+.he-logo-word{font-family:"Playfair Display",Georgia,serif;font-size:29px;font-weight:700;letter-spacing:.2px;background:linear-gradient(90deg,#D4145A,#FF7628);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.he-topbar{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid #F6D9CE}
+.he-topbar-in{max-width:1380px;margin:auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+@media(max-width:640px){.he-logo-mark{width:38px;height:38px;flex-basis:38px}.he-logo-word{font-size:25px}.he-topbar-in{padding:8px 14px}}
+
+body{background:linear-gradient(180deg,#fff 0,#FEF0E1 420px,#fff 900px)!important;color:#5F5A6B!important;font-family:Poppins,Arial,sans-serif}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:#26233C!important;-webkit-text-fill-color:#26233C}
+p{color:#5F5A6B}
+.card,.pack,.service{border-color:#F6D9CE!important}
+.eyebrow{color:#D4145A!important;letter-spacing:2px}
+.pill,.meta span,.chips span,.tag{background:#FDE7EF!important;border-color:#F6D9CE!important;color:#D4145A!important}
+.meta .primary{background:linear-gradient(90deg,#D4145A,#FF7628)!important;color:#fff!important}
+.primary-btn{background:linear-gradient(90deg,#D4145A,#FF7628)!important;color:#fff!important;border-radius:14px}
+.secondary{background:#fff!important;border:1.5px solid #D4145A!important;color:#D4145A!important;border-radius:14px}
+.tabs span{background:#FFF0F3;color:#D4145A;border-color:#F6D9CE;border-radius:999px}
+.tabs .on{background:linear-gradient(90deg,#D4145A,#FF7628)!important;color:#fff!important;border-color:transparent!important}
+nav.he-mainnav{height:auto;padding:0}
+.he-navlinks{display:flex;gap:28px;font-size:14px;font-weight:600;color:#26233C}
+@media(max-width:640px){.he-navlinks{display:none}}
 </style></head><body>
 
 <div class="stickybar" id="stickybar"><div class="sticky-inner">
@@ -156,10 +179,10 @@ section.card,.identity,.pricecard{scroll-margin-top:92px}
  <div class="sticky-price"><small>Minimum price</small><strong>₹45,000</strong></div>
  <button class="btn primary-btn sticky-btn" onclick="openModal()">➤ Send Inquiry</button>
 </div></div>
+<header class="he-topbar"><div class="he-topbar-in">
+<nav class="he-mainnav" style="display:flex;align-items:center;justify-content:space-between;width:100%"><span class="he-logo" role="img" aria-label="HarEvent"><svg class="he-logo-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="heGradV" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D4145A"/><stop offset="1" stop-color="#FF7628"/></linearGradient></defs><circle cx="24" cy="24" r="21.5" fill="none" stroke="url(#heGradV)" stroke-width="2"/><text x="24" y="31" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="19" font-weight="700" fill="url(#heGradV)">HE</text></svg><span class="he-logo-word">HarEvent</span></span><div class="he-navlinks"><span>Vendors</span><span>Venues</span><span>Categories</span><span>Login</span></div></nav></div></header>
 <div class="wrap">
-<nav><div class="logo">Har<b>Event</b></div><div class="navlinks"><span>Vendors</span><span>Venues</span><span>Categories</span><span>Login</span></div></nav>
-
-<header class="hero">
+<header class="hero" style="margin-top:24px">
  <div class="hero-left">
   <div class="gallery"><div class="drapes"></div><div class="garland"></div><div class="lanterns"><i></i><i></i><i></i><i></i><i></i></div><div class="lights"><span>✦</span><span>✦</span><span>✦</span><span>✦</span><span>✦</span><span>✦</span><span>✦</span></div><div class="arch"></div>
   <div class="floor"></div><div class="caption">✦ Wedding stories · Lucknow</div><div class="badge"><svg class="verified-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" fill="#f2c94c" stroke="#7a5410" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="#5f3d08" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Gold Verified Vendor</div>

@@ -1,21 +1,33 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HarEvent Designs — Vendor Profile & Customer Dashboard</title>
-<style>
-*{box-sizing:border-box}body{font-family:Poppins,system-ui,sans-serif;margin:0;min-height:100vh;background:radial-gradient(900px 500px at 15% 0%,#7a1038 0,transparent 60%),radial-gradient(800px 500px at 90% 100%,#8a3a08 0,transparent 55%),#1d0714;color:#fff}
-main{max-width:980px;margin:0 auto;padding:56px 22px 64px;text-align:center}
-.badge{display:inline-block;padding:7px 16px;border:1px solid #d4af37;color:#f3d27a;border-radius:999px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
-h1{font-family:Georgia,serif;font-size:clamp(36px,6vw,58px);margin:20px 0 10px;line-height:1.1}
-h1 span{background:linear-gradient(90deg,#ff5c93,#ff7628);-webkit-background-clip:text;background-clip:text;color:transparent}
-p.sub{color:#f3d9e2;max-width:620px;margin:0 auto 40px;font-size:17px;line-height:1.6}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;text-align:left}
-.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:28px;backdrop-filter:blur(6px)}
-.card h2{font-family:Georgia,serif;margin:0 0 10px;font-size:26px}
-.card p{color:#ecd7de;line-height:1.6;margin:0 0 16px}
-.card ul{margin:0 0 22px;padding-left:18px;color:#f7e8ed;line-height:1.9}
-a.btn{display:inline-block;padding:14px 26px;background:linear-gradient(90deg,#d4145a,#ff7628);color:#fff;text-decoration:none;border-radius:12px;font-weight:600}
-footer{margin-top:44px;color:#cfa9b6;font-size:14px}
-</style></head><body><main>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}html,body{overflow-x:hidden;max-width:100%}
+body{font-family:Poppins,system-ui,sans-serif;margin:0;min-height:100vh;background:#FEF0E1;color:#5F5A6B}
+
+/* HarEvent main-website match */
+.he-logo{display:inline-flex;align-items:center;gap:10px;flex:0 0 auto;white-space:nowrap;line-height:1}
+.he-logo-mark{width:44px;height:44px;flex:0 0 44px;display:block}
+.he-logo-word{font-family:"Playfair Display",Georgia,serif;font-size:29px;font-weight:700;letter-spacing:.2px;background:linear-gradient(90deg,#D4145A,#FF7628);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.he-topbar{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid #F6D9CE}
+.he-topbar-in{max-width:1380px;margin:auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+@media(max-width:640px){.he-logo-mark{width:38px;height:38px;flex-basis:38px}.he-logo-word{font-size:25px}.he-topbar-in{padding:8px 14px}}
+
+main{max-width:980px;margin:0 auto;padding:48px 22px 64px;text-align:center}
+.badge{display:inline-block;padding:7px 16px;background:#FDE7EF;color:#D4145A;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+h1{font-family:"Playfair Display",Georgia,serif;color:#26233C;font-size:clamp(36px,6vw,58px);margin:20px 0 10px;line-height:1.1}
+h1 span{background:linear-gradient(90deg,#D4145A,#FF7628);-webkit-background-clip:text;background-clip:text;color:transparent}
+p.sub{color:#5F5A6B;max-width:620px;margin:0 auto 40px;font-size:17px;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:22px;text-align:left}
+.card{background:#fff;border:1px solid #F6D9CE;border-radius:20px;padding:28px;box-shadow:0 16px 38px rgba(38,35,60,.08)}
+.card h2{font-family:"Playfair Display",Georgia,serif;color:#26233C;margin:0 0 10px;font-size:26px}
+.card p{line-height:1.6;margin:0 0 16px}
+.card ul{margin:0 0 22px;padding-left:18px;line-height:1.9}
+a.btn{display:inline-block;padding:14px 26px;background:linear-gradient(90deg,#D4145A,#FF7628);color:#fff;text-decoration:none;border-radius:14px;font-weight:700}
+footer{margin-top:44px;color:#5F5A6B;font-size:14px}
+</style></head><body>
+<header class="he-topbar"><div class="he-topbar-in"><span class="he-logo" role="img" aria-label="HarEvent"><svg class="he-logo-mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="heGradL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#D4145A"/><stop offset="1" stop-color="#FF7628"/></linearGradient></defs><circle cx="24" cy="24" r="21.5" fill="none" stroke="url(#heGradL)" stroke-width="2"/><text x="24" y="31" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-size="19" font-weight="700" fill="url(#heGradL)">HE</text></svg><span class="he-logo-word">HarEvent</span></span></div></header>
+<main>
 <span class="badge">HarEvent Design Preview</span>
-<h1>Vendor Profile &<br><span>Customer Dashboard</span></h1>
+<h1>Vendor Profile &amp;<br><span>Customer Dashboard</span></h1>
 <p class="sub">Two premium design previews for the HarEvent marketplace — open either design below to check the complete layout.</p>
 <div class="grid">
 <section class="card"><h2>Vendor Profile</h2><p>WedMeGood-style vendor page with gallery, packages and enquiry flow.</p>
