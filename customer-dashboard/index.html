@@ -442,6 +442,68 @@ main,.wrap,.he-dash-main{animation:he4dFade .55s ease backwards}
  .he-pay th,.he-pay td{padding:8px 6px!important;white-space:normal!important;word-break:break-word}
 }
 @media(max-width:560px){.he-wish{grid-template-columns:minmax(0,1fr)!important}.he-dash-main{padding:16px 12px 96px!important}}
+
+/* ===== HarEvent strong main-website colours (not halka) ===== */
+:root{--he-pink:#D4145A;--he-pink-deep:#B80F4E;--he-orange:#FF7628;--he-coral:#F05B43;--he-cream:#FEF0E1;--he-cream-deep:#FDEBD3;--he-navy:#26233C;--he-body:#3D3748;--he-border:#F0A98F;--he-border-pink:#F28BB4}
+html,body{overflow-x:clip;max-width:100%}
+body{color:var(--he-body)!important;background:
+ radial-gradient(900px 480px at 6% -120px,rgba(212,20,90,.26),transparent 62%),
+ radial-gradient(840px 460px at 98% -80px,rgba(255,118,40,.28),transparent 60%),
+ linear-gradient(180deg,var(--he-cream-deep) 0%,var(--he-cream) 46%,#FDE3C8 100%)!important}
+h1,h2,h3,h4,.card h2,.he-card-head h3,.identity h1,.dialog h2,.inline-form h2{color:var(--he-navy)!important;opacity:1!important;font-weight:800!important}
+.identity h1{background:none!important;-webkit-text-fill-color:var(--he-navy)!important}
+p,li,td,.card p,.card ul,.he-msg p,.he-booking p,footer,.note,.he-dash-side-foot p{color:var(--he-body)!important;opacity:1!important}
+p.sub{color:#4A4358!important;font-weight:500}
+.eyebrow,.label,.he-dash-stat p,.stat span,.sticky-price small,.vendorbox small{color:var(--he-pink-deep)!important;opacity:1!important;font-weight:800!important}
+.he-topbar,.stickybar{background:#fff!important;border-bottom:2px solid var(--he-border-pink)!important;box-shadow:0 10px 30px rgba(212,20,90,.16)!important}
+.he-navlinks,.he-navlinks span{color:var(--he-navy)!important;font-weight:700!important;opacity:1!important}
+.badge{background:#FBD3E2!important;color:var(--he-pink-deep)!important;border:1.5px solid var(--he-border-pink)!important;font-weight:800!important;opacity:1!important}
+.card,.he-card,.pack,.service,.stat,.he-dash-stat,.identity,.pricecard,.inline-form,.dialog,.he-dash-side{background:#fff!important;border:1.5px solid var(--he-border)!important;box-shadow:0 4px 10px rgba(38,35,60,.08),0 20px 44px rgba(212,20,90,.16),0 42px 84px rgba(38,35,60,.14)!important}
+.he-booking,.he-wish-card,.he-msg{background:#FFFCF8!important;border:1.5px solid #F3C3A8!important;box-shadow:0 12px 30px rgba(212,20,90,.12)!important}
+.pack.hot{border:2.5px solid var(--he-pink)!important}
+.btn:not(.secondary),.primary-btn,.sticky-btn,.submit,.he-btn:not(.light):not(.ghost),a.btn{background:linear-gradient(90deg,var(--he-pink) 0%,var(--he-coral) 52%,var(--he-orange) 100%)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-weight:800!important;opacity:1!important;box-shadow:0 14px 32px rgba(212,20,90,.38),0 26px 52px rgba(255,118,40,.24),inset 0 1px 0 rgba(255,255,255,.55)!important}
+.secondary,.he-btn.light,.he-btn.ghost{background:#fff!important;color:var(--he-pink-deep)!important;-webkit-text-fill-color:var(--he-pink-deep)!important;border:2px solid var(--he-pink)!important;font-weight:800!important;opacity:1!important}
+.tabs span,.pill,.meta span,.chips span,.he-pill,.tag,.count{background:#FDE7EF!important;color:var(--he-pink-deep)!important;border:1.5px solid var(--he-border-pink)!important;font-weight:800!important;opacity:1!important}
+.tabs span.on,.he-dash-nav button.active,.he-dash-bottomnav button.active{background:linear-gradient(90deg,var(--he-pink),var(--he-orange))!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border-color:transparent!important}
+.meta .primary{background:linear-gradient(90deg,var(--he-pink),var(--he-orange))!important;color:#fff!important}
+.meta .gold,.gold{background:#FFF0C9!important;color:#7A4D00!important;border:1.5px solid #E8B93E!important}
+.price{background:linear-gradient(120deg,var(--he-pink) 0%,var(--he-coral) 52%,var(--he-orange) 100%)!important;color:#fff!important;box-shadow:0 20px 46px rgba(212,20,90,.40)!important}
+.price small,.price strong,.price span{color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important}
+.price span{background:rgba(255,255,255,.28)!important;border:1px solid rgba(255,255,255,.65)}
+.pack strong,.service small,.stat strong,.he-dash-stat b,.rating,.loc{color:var(--he-pink-deep)!important;opacity:1!important}
+.stat strong,.he-dash-stat b{color:var(--he-navy)!important}
+.icons button{border:2px solid var(--he-border-pink)!important;color:var(--he-pink)!important;background:#FFF5F8!important}
+.field input,.field select,.he-form input,.he-form select,.he-dash-search{border:1.5px solid #E8A58F!important;color:var(--he-navy)!important;background:#fff!important;opacity:1!important}
+.field label,.he-form label{color:var(--he-navy)!important;font-weight:700!important;opacity:1!important}
+input::placeholder{color:#6B6478!important;opacity:1!important}
+.vendorbox{background:#FFF0F3!important;border:1.5px solid var(--he-border-pink)!important}
+.he-dash-side{border-right:2px solid var(--he-border)!important;color:var(--he-navy)!important}
+.he-dash-user{background:var(--he-cream-deep)!important;border:1.5px solid var(--he-border)!important;color:var(--he-navy)!important}
+.he-dash-user small,.he-dash-logo small{color:#4A4358!important;opacity:1!important}
+.he-dash-nav button:not(.active),.he-dash-bottomnav button:not(.active){color:var(--he-navy)!important;opacity:1!important;font-weight:700!important}
+.he-dash-nav button:not(.active) svg,.he-dash-bottomnav button:not(.active) svg{color:var(--he-navy)!important;stroke:var(--he-navy)!important;opacity:1!important}
+.he-dash-bottomnav{background:#fff!important;border:2px solid var(--he-border-pink)!important;opacity:1!important;box-shadow:0 18px 44px rgba(212,20,90,.26)!important}
+.he-dash-hero{background:linear-gradient(120deg,#8F0F42 0%,var(--he-pink) 46%,var(--he-coral) 72%,var(--he-orange) 100%)!important;box-shadow:0 26px 60px rgba(212,20,90,.38),0 52px 104px rgba(38,35,60,.22)!important}
+.he-dash-hero h2,.he-dash-hero h3{color:#fff!important;-webkit-text-fill-color:#fff!important}
+.he-dash-hero p{color:rgba(255,255,255,.97)!important}
+.he-dash-hero .eyebrow{color:#FFE3B3!important}
+.he-dash-count,.he-dash-count small{color:#fff!important;opacity:1!important}
+.he-pay th{background:#FBD3E2!important;color:var(--he-navy)!important;font-weight:800!important;border-bottom:2px solid var(--he-border-pink)!important}
+.he-pay td{color:#332E42!important;border-bottom:1.5px solid #F3C3A8!important;font-weight:500}
+.he-pay .amt{color:var(--he-navy)!important;font-weight:800!important}
+.he-progress{background:#F6C9B4!important}
+.he-progress .bar{background:linear-gradient(90deg,var(--he-pink),var(--he-orange))!important}
+.he-pill.ok{background:#D9F2E3!important;color:#0B6B3A!important;border-color:#5FBF8A!important}
+.he-pill.wait{background:#FFF0C9!important;color:#7A4D00!important;border-color:#E8B93E!important}
+.he-pill.done{background:#D9F2E3!important;color:#0B6B3A!important;border-color:#5FBF8A!important}
+.gallery{background:linear-gradient(160deg,#7A0C3C 0%,var(--he-pink) 44%,var(--he-orange) 100%)!important;border:2px solid var(--he-border)!important}
+.caption{background:rgba(61,10,30,.72)!important;color:#fff!important;border:1.5px solid rgba(255,227,179,.85)!important;opacity:1!important}
+.sticky-vendor strong{color:var(--he-navy)!important;opacity:1!important}
+.sticky-vendor span{color:#4A4358!important;opacity:1!important;font-weight:700!important}
+.sticky-price strong{color:var(--he-pink-deep)!important;opacity:1!important}
+a{color:var(--he-pink-deep);font-weight:700}
+@media(max-width:640px){.card,.he-card,.pack,.service,.stat,.he-dash-stat{box-shadow:0 12px 30px rgba(212,20,90,.18),0 28px 56px rgba(38,35,60,.14)!important}}
+
 </style></head><body>
 <div class="he-dash"><header class="he-topbar he-mobile-top"><div class="he-topbar-in"><span class="he-logo" role="img" aria-label="HarEvent"><img class="he-logo-mark" src="https://harevent-marketplace.vercel.app/logo.png" alt="HarEvent logo" style="width:52px;height:52px;object-fit:cover;object-position:top center;flex:0 0 52px"><span class="he-logo-word">HarEvent</span></span></div></header><div class="he-dash-shell">
 <aside class="he-dash-side">
