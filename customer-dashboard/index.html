@@ -396,6 +396,39 @@ main,.wrap,.he-dash-main{animation:he4dFade .55s ease backwards}
  .he-pay-wrap{margin:0 -4px;padding:0 4px}
 }
 @media(max-width:640px){.he-pay{display:table!important;white-space:normal}}
+
+/* final mobile contrast + overflow fix */
+*{box-sizing:border-box}
+.he-dash-shell,.he-dash-main,.he-dash-grid,.he-dash-grid>*,.he-card,.he-booking,.he-booking>*,.he-wish,.he-wish-card,.he-msg,.he-msg>*,.he-dash-stats,.he-dash-stat,.he-pay-wrap{min-width:0!important;max-width:100%}
+.he-dash-grid{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}
+.he-wish{grid-template-columns:repeat(3,minmax(0,1fr))}
+.he-dash-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.he-form{grid-template-columns:repeat(2,minmax(0,1fr))}
+.he-booking h4,.he-booking p,.he-wish-card h4,.he-wish-card p,.he-msg h4,.he-msg p{overflow-wrap:anywhere;word-break:break-word}
+.he-msg>div{flex:1 1 auto}
+.price{color:#fff!important;opacity:1!important;font-family:Poppins,Arial,sans-serif!important;text-shadow:none!important;-webkit-text-fill-color:#fff!important;background-clip:border-box!important;-webkit-background-clip:border-box!important}
+.he-pay-wrap{overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+.he-pay{width:100%;table-layout:auto}
+@media(max-width:820px){
+ .he-dash-bottomnav{background:#fff!important;opacity:1!important}
+ .he-dash-bottomnav button{color:#26233C!important;opacity:1!important;font-weight:600!important}
+ .he-dash-bottomnav button svg{color:#26233C!important;opacity:1!important;stroke:#26233C!important}
+ .he-dash-bottomnav button.active{color:#fff!important;background:linear-gradient(90deg,#D4145A,#FF7628)!important}
+ .he-dash-bottomnav button.active svg{color:#fff!important;stroke:#fff!important}
+ .he-dash-grid{grid-template-columns:minmax(0,1fr)!important}
+ .he-dash-main{padding:18px 14px 104px!important;width:100%}
+}
+@media(max-width:640px){
+ .he-card{padding:18px 14px!important;overflow:hidden}
+ .he-pay{display:table!important;white-space:normal!important;font-size:12px!important}
+ .he-pay th,.he-pay td{padding:9px 5px 9px 0!important;overflow-wrap:anywhere}
+ .he-pay th{font-size:10px;letter-spacing:.6px}
+ .he-pay td.amt{white-space:nowrap}
+ .he-booking{gap:11px}.he-thumb{width:58px;height:58px;flex-basis:58px}
+ .he-wish{grid-template-columns:minmax(0,1fr)!important}
+ .he-dash-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .he-form{grid-template-columns:minmax(0,1fr)!important}
+}
 </style></head><body>
 <div class="he-dash"><header class="he-topbar he-mobile-top"><div class="he-topbar-in"><span class="he-logo" role="img" aria-label="HarEvent"><img class="he-logo-mark" src="https://harevent-marketplace.vercel.app/logo.png" alt="HarEvent logo" style="width:52px;height:52px;object-fit:cover;object-position:top center;flex:0 0 52px"><span class="he-logo-word">HarEvent</span></span></div></header><div class="he-dash-shell">
 <aside class="he-dash-side">
