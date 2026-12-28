@@ -282,6 +282,12 @@
 body{margin:0}
 .he-dash-bell svg,.he-dash-search svg{width:19px;height:19px}
 .he-wish-card .heart svg{width:16px;height:16px}
+
+html{scroll-behavior:smooth}html,body{overflow-x:hidden;max-width:100%}
+section[id]{scroll-margin-top:18px}
+.he-card.flash{box-shadow:0 0 0 2px rgba(212,20,90,.45),0 10px 26px rgba(65,22,40,.08)}
+.he-dash-nav button,.he-dash-bottomnav button{cursor:pointer}
+@media(max-width:640px){.he-pay{display:block;overflow-x:auto;white-space:nowrap}}
 </style></head><body>
 <div class="he-dash"><div class="he-dash-shell">
 <aside class="he-dash-side">
@@ -297,7 +303,7 @@ body{margin:0}
 <label class="he-dash-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5a6 6 0 1 0 0 12 6 6 0 0 0 0-12zm4.5 10.5L20 20"/></svg><input placeholder="Vendor, venue ya service search karein"></label>
 <button class="he-dash-bell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16v-5a6 6 0 1 1 12 0v5l1.5 3h-15zM10 21a2.2 2.2 0 0 0 4 0"/></svg><i></i></button></div>
 
-<section class="he-dash-hero"><span class="eyebrow">Your Big Day</span>
+<section class="he-dash-hero" id="overview"><span class="eyebrow">Your Big Day</span>
 <h2>Priya weds Aarav — bas kuch hafton ki baat hai</h2>
 <p>Venue aur decorator confirm ho chuke hain. Caterer ka quote aate hi aapki planning 80% complete ho jayegi.</p>
 <div class="he-dash-hero-row"><button class="he-btn light">Explore Vendors</button>
@@ -308,7 +314,7 @@ body{margin:0}
 <section class="he-dash-stats"><div class="he-dash-stat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm0 5h14M8 3v4M16 3v4"/></svg></div><b>3</b><p>Active bookings</p></div><div class="he-dash-stat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z M4 7l8 6 8-6"/></svg></div><b>2</b><p>Enquiries pending</p></div><div class="he-dash-stat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 11C19 15.4 12 20 12 20z"/></svg></div><b>6</b><p>Saved vendors</p></div><div class="he-dash-stat"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v11H3z M3 10h18"/></svg></div><b>₹80,000</b><p>Advance paid</p></div></section>
 
 <div class="he-dash-grid"><div>
-<section class="he-card"><div class="he-card-head"><h3>My Bookings &amp; Enquiries</h3><a href="#">View all</a></div>
+<section class="he-card" id="bookings"><div class="he-card-head"><h3>My Bookings &amp; Enquiries</h3><a href="#">View all</a></div>
 <div class="he-booking"><div class="he-thumb t1">I</div>
 <div><h4>Imperial Palace &amp; Banquets</h4><p>Wedding Venue • Kharadi, Pune<br>Event date: 14 Feb 2027</p></div>
 <div class="side"><div class="price">₹3,50,000</div><span class="he-pill ok">Confirmed</span></div></div><div class="he-booking"><div class="he-thumb t2">M</div>
@@ -319,7 +325,7 @@ body{margin:0}
 <div class="he-progress"><div class="bar"><i style="width:65%"></i></div>
 <p>Event planning 65% complete — caterer confirm hote hi 80% ho jayegi.</p></div></section>
 
-<section class="he-card"><div class="he-card-head"><h3>Saved Vendors</h3><a href="#">View all</a></div>
+<section class="he-card" id="saved-vendors"><div class="he-card-head"><h3>Saved Vendors</h3><a href="#">View all</a></div>
 <div class="he-wish"><div class="he-wish-card"><div class="he-thumb t4 ph" style="width:auto;border-radius:0">R
 <button class="heart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 11C19 15.4 12 20 12 20z"/></svg></button></div>
 <div class="body"><h4>Royal Moments Photography</h4><p>Pune</p><div class="row"><span class="price">₹85,000</span>
@@ -331,7 +337,7 @@ body{margin:0}
 <div class="body"><h4>Vibe Events DJ &amp; Entertainment</h4><p>Mumbai</p><div class="row"><span class="price">₹45,000</span>
 <span class="rate">★ 4.7</span></div></div></div></div></section>
 
-<section class="he-card"><div class="he-card-head"><h3>Payments</h3></div>
+<section class="he-card" id="payments"><div class="he-card-head"><h3>Payments</h3></div>
 <table class="he-pay"><thead><tr><th>Item</th><th>Date</th><th>Amount</th><th>Status</th></tr></thead><tbody>
 <tr><td>Imperial Palace — booking advance</td><td>20 Dec 2026</td><td class="amt">₹50,000</td><td><span class="he-pill ok">Paid</span></td></tr>
 <tr><td>Mayur Mandap — advance</td><td>22 Dec 2026</td><td class="amt">₹30,000</td><td><span class="he-pill ok">Paid</span></td></tr>
@@ -340,14 +346,14 @@ body{margin:0}
 </div>
 
 <div>
-<section class="he-card"><div class="he-card-head"><h3>Messages</h3><a href="#">Open inbox</a></div><div class="he-msg"><div class="av" style="background:#d4145a">I</div>
+<section class="he-card" id="messages"><div class="he-card-head"><h3>Messages</h3><a href="#">Open inbox</a></div><div class="he-msg"><div class="av" style="background:#d4145a">I</div>
 <div style="min-width:0;flex:1"><h4>Imperial Palace &amp; Banquets <time>10:24 AM</time></h4><p>Ma'am, hall booking confirm ho gayi hai. Advance receipt bhej di hai.</p></div>
 <span class="unread"></span></div><div class="he-msg"><div class="av" style="background:#b8860b">M</div>
 <div style="min-width:0;flex:1"><h4>Mayur Mandap &amp; Floral <time>Yesterday</time></h4><p>Stage design ke 2 options bhej diye hain, jo pasand aaye bata dijiye.</p></div>
 <span class="unread"></span></div><div class="he-msg"><div class="av" style="background:#12805c">H</div>
 <div style="min-width:0;flex:1"><h4>HarEvent Support <time>Mon</time></h4><p>Aapki enquiry 3 vendors ko bhej di gayi hai. Reply aate hi notify karenge.</p></div>
 </div></section>
-<section class="he-card"><div class="he-card-head"><h3>Planning Checklist</h3></div>
+<section class="he-card" id="checklist"><div class="he-card-head"><h3>Planning Checklist</h3></div>
 <ul class="he-check"><li class="done"><span class="box">✓</span><span>Venue book kar liya</span><small>Done</small></li><li class="done"><span class="box">✓</span><span>Decorator final kar liya</span><small>Done</small></li><li class=""><span class="box"></span><span>Caterer ka quote confirm karna hai</span><small>This week</small></li><li class=""><span class="box"></span><span>Photographer shortlist karna hai</span><small>Next week</small></li><li class=""><span class="box"></span><span>Guest list taiyaar karni hai</span><small>January</small></li></ul></section>
 <section class="he-card" style="background:linear-gradient(135deg,#fff1f5,#fff7f0)">
 <div class="he-card-head"><h3>Need Help?</h3></div>
@@ -356,4 +362,39 @@ body{margin:0}
 </div></div>
 </main></div>
 <nav class="he-dash-bottomnav"><button class="active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Overview</button><button class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm0 5h14M8 3v4M16 3v4"/></svg>Bookings</button><button class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z M4 7l8 6 8-6"/></svg>Enquiries</button><button class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 11C19 15.4 12 20 12 20z"/></svg>Wishlist</button><button class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Messages</button></nav>
-</div></body></html>
+</div>
+<script>
+(function(){
+ var map={'Overview':'overview','My Bookings':'bookings','Bookings':'bookings','My Enquiries':'bookings','Enquiries':'bookings','Wishlist':'saved-vendors','Messages':'messages','Payments':'payments','Profile Settings':'checklist'};
+ function go(id){
+  var el=document.getElementById(id); if(!el)return;
+  el.scrollIntoView({behavior:'smooth',block:'start'});
+  el.classList.add('flash'); setTimeout(function(){el.classList.remove('flash')},1400);
+ }
+ function label(btn){return btn.textContent.replace(/[0-9]/g,'').trim()}
+ document.querySelectorAll('.he-dash-nav button,.he-dash-bottomnav button').forEach(function(btn){
+  btn.addEventListener('click',function(){
+   var name=label(btn), id=map[name]; if(!id)return;
+   document.querySelectorAll('.he-dash-nav button,.he-dash-bottomnav button').forEach(function(b){
+    var bn=label(b);
+    b.classList.toggle('active', map[bn]===id && (bn===name || bn.replace('My ','')===name.replace('My ','')));
+   });
+   btn.classList.add('active');
+   go(id);
+  });
+ });
+ document.querySelectorAll('button').forEach(function(btn){
+  var t=btn.textContent.trim();
+  if(t==='Explore Vendors')btn.addEventListener('click',function(){go('saved-vendors')});
+  if(t==='Plan My Event')btn.addEventListener('click',function(){go('checklist')});
+  if(t==='Talk to HarEvent Team')btn.addEventListener('click',function(){go('messages')});
+ });
+ document.querySelectorAll('.he-card-head a').forEach(function(a){
+  a.addEventListener('click',function(e){
+   e.preventDefault();
+   var card=a.closest('section[id]'); if(card)go(card.id);
+  });
+ });
+})();
+</script>
+</body></html>
