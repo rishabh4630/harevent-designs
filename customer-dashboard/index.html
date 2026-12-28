@@ -429,6 +429,19 @@ main,.wrap,.he-dash-main{animation:he4dFade .55s ease backwards}
  .he-dash-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
  .he-form{grid-template-columns:minmax(0,1fr)!important}
 }
+
+/* final responsive fix */
+@media(max-width:1100px){
+ .he-dash-shell{grid-template-columns:minmax(0,1fr)!important}
+ .he-dash-grid{grid-template-columns:minmax(0,1fr)!important}
+ .he-dash-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .he-wish{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .he-card,.he-booking,.he-msg{max-width:100%!important;box-sizing:border-box!important}
+ .he-pay-wrap{overflow-x:auto!important;max-width:100%!important}
+ .he-pay{min-width:0!important;width:100%!important;font-size:12px!important}
+ .he-pay th,.he-pay td{padding:8px 6px!important;white-space:normal!important;word-break:break-word}
+}
+@media(max-width:560px){.he-wish{grid-template-columns:minmax(0,1fr)!important}.he-dash-main{padding:16px 12px 96px!important}}
 </style></head><body>
 <div class="he-dash"><header class="he-topbar he-mobile-top"><div class="he-topbar-in"><span class="he-logo" role="img" aria-label="HarEvent"><img class="he-logo-mark" src="https://harevent-marketplace.vercel.app/logo.png" alt="HarEvent logo" style="width:52px;height:52px;object-fit:cover;object-position:top center;flex:0 0 52px"><span class="he-logo-word">HarEvent</span></span></div></header><div class="he-dash-shell">
 <aside class="he-dash-side">
