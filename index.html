@@ -23,6 +23,69 @@ p.sub{color:#5F5A6B;max-width:620px;margin:0 auto 40px;font-size:17px;line-heigh
 .card ul{margin:0 0 22px;padding-left:18px;line-height:1.9}
 a.btn{display:inline-block;padding:14px 26px;background:linear-gradient(90deg,#D4145A,#FF7628);color:#fff;text-decoration:none;border-radius:14px;font-weight:700}
 footer{margin-top:44px;color:#5F5A6B;font-size:14px}
+
+/* ===== HarEvent premium 4D depth layer (identity colours/logo unchanged) ===== */
+:root{--he-pink-4d:#D4145A;--he-orange-4d:#FF7628;--he-cream-4d:#FEF0E1;--he-navy-4d:#26233C;--he-shadow-soft:0 2px 6px rgba(38,35,60,.05),0 14px 34px rgba(212,20,90,.10),0 34px 70px rgba(38,35,60,.10);--he-shadow-lift:0 4px 10px rgba(38,35,60,.07),0 24px 48px rgba(212,20,90,.16),0 48px 96px rgba(38,35,60,.16);--he-inner:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 0 1px rgba(255,255,255,.55)}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip;max-width:100%}
+body{background:
+ radial-gradient(900px 460px at 8% -120px,rgba(212,20,90,.14),transparent 62%),
+ radial-gradient(820px 440px at 96% -80px,rgba(255,118,40,.15),transparent 60%),
+ radial-gradient(700px 520px at 50% 115%,rgba(254,240,225,.95),transparent 65%),
+ linear-gradient(180deg,#FFFDFB 0%,var(--he-cream-4d) 52%,#FFF9F2 100%)!important}
+img,svg{max-width:100%}
+.he-logo-mark{filter:drop-shadow(0 6px 14px rgba(212,20,90,.22))}
+.he-logo-word{text-shadow:0 1px 0 rgba(255,255,255,.8)}
+/* glass headers / sticky bars */
+.he-topbar,.stickybar,.he-dash-bottomnav{background:rgba(255,255,255,.86)!important;-webkit-backdrop-filter:blur(18px) saturate(1.45);backdrop-filter:blur(18px) saturate(1.45);box-shadow:0 1px 0 rgba(246,217,206,.9),0 14px 38px rgba(38,35,60,.10)}
+.he-dash-bottomnav{box-shadow:0 18px 44px rgba(38,35,60,.20),var(--he-inner)}
+/* premium depth cards */
+.card,.he-card,.pack,.service,.stat,.tile,.he-dash-stat,.he-booking,.he-wish-card,.he-msg,.gallery,.he-dash-hero,.he-dash-side,.dialog,.pricecard,.identity,.inline-form{
+ box-shadow:var(--he-shadow-soft),var(--he-inner)!important;
+ transform:translateZ(0);
+ transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s cubic-bezier(.22,1,.36,1),border-color .3s ease;
+ will-change:transform}
+.he-dash-hero,.gallery{box-shadow:0 24px 60px rgba(212,20,90,.22),0 52px 110px rgba(38,35,60,.20),var(--he-inner)!important}
+.pack.hot,.he-dash-stat{box-shadow:0 18px 44px rgba(212,20,90,.18),0 40px 84px rgba(38,35,60,.13),var(--he-inner)!important}
+.tile,.he-thumb,.thumbs i{box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -34px 44px rgba(38,35,60,.20),0 14px 32px rgba(38,35,60,.16)}
+/* entrance */
+@keyframes he4dRise{from{opacity:0;transform:translateY(22px) scale(.992)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes he4dFade{from{opacity:0}to{opacity:1}}
+main,.wrap,.he-dash-main{animation:he4dFade .55s ease backwards}
+.card,.he-card,.pack,.service,.stat,.he-dash-stat,.he-booking,.he-wish-card,.gallery,.he-dash-hero,.identity,.pricecard{animation:he4dRise .7s cubic-bezier(.22,1,.36,1) backwards}
+.grid>.card:nth-child(2),.packages>.pack:nth-child(2),.services>.service:nth-child(2),.stats>.stat:nth-child(2),.he-dash-stats>.he-dash-stat:nth-child(2){animation-delay:.08s}
+.packages>.pack:nth-child(3),.services>.service:nth-child(3),.stats>.stat:nth-child(3),.he-dash-stats>.he-dash-stat:nth-child(3){animation-delay:.16s}
+.services>.service:nth-child(4),.stats>.stat:nth-child(4),.he-dash-stats>.he-dash-stat:nth-child(4){animation-delay:.24s}
+.services>.service:nth-child(5){animation-delay:.32s}.services>.service:nth-child(6){animation-delay:.40s}
+/* buttons: depth + shine sweep */
+.btn,.he-btn,.primary-btn,.sticky-btn,.submit{position:relative;overflow:hidden;isolation:isolate;box-shadow:0 10px 26px rgba(212,20,90,.26),0 22px 44px rgba(255,118,40,.16),inset 0 1px 0 rgba(255,255,255,.55);transition:transform .3s cubic-bezier(.22,1,.36,1),box-shadow .3s ease,filter .3s ease}
+.btn::after,.he-btn::after,.primary-btn::after,.sticky-btn::after,.submit::after{content:"";position:absolute;inset:-40% auto -40% -70%;width:45%;transform:rotate(18deg) translateX(-160%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);pointer-events:none;transition:transform .75s cubic-bezier(.22,1,.36,1);z-index:1}
+.btn:active,.he-btn:active,.primary-btn:active,.sticky-btn:active,.submit:active{transform:translateY(1px) scale(.99)}
+.secondary,.he-btn.light,.he-btn.ghost{box-shadow:0 8px 22px rgba(38,35,60,.08),var(--he-inner)}
+/* inputs / chips / tabs depth */
+.field input,.field select,.he-dash-search input{box-shadow:inset 0 2px 6px rgba(38,35,60,.05),0 1px 0 rgba(255,255,255,.9);transition:border-color .25s ease,box-shadow .25s ease}
+.field input:focus,.field select:focus,.he-dash-search input:focus{outline:none;border-color:rgba(212,20,90,.55)!important;box-shadow:0 0 0 4px rgba(212,20,90,.13),0 12px 28px rgba(212,20,90,.10)}
+.tabs span,.pill,.meta span,.chips span,.he-pill{box-shadow:0 6px 16px rgba(38,35,60,.07),var(--he-inner);transition:transform .25s ease,box-shadow .25s ease}
+.modal.open .dialog{animation:he4dRise .38s cubic-bezier(.22,1,.36,1) backwards}
+.price{background-image:linear-gradient(120deg,#D4145A,#F05B43 52%,#FF7628)!important;box-shadow:0 18px 42px rgba(212,20,90,.30),inset 0 1px 0 rgba(255,255,255,.45)!important}
+/* real hover tilt only where hover exists */
+@media (hover:hover) and (pointer:fine){
+ .card:hover,.he-card:hover,.pack:hover,.service:hover,.stat:hover,.he-dash-stat:hover,.he-booking:hover,.he-wish-card:hover,.he-msg:hover{transform:perspective(1100px) rotateX(1.6deg) rotateY(-1.6deg) translateY(-7px);box-shadow:var(--he-shadow-lift),var(--he-inner)!important}
+ .tile:hover{transform:perspective(900px) rotateX(2deg) rotateY(-2deg) translateY(-5px) scale(1.015)}
+ .btn:hover,.he-btn:hover,.primary-btn:hover,.sticky-btn:hover,.submit:hover{transform:translateY(-2px);filter:saturate(1.06);box-shadow:0 16px 34px rgba(212,20,90,.32),0 30px 58px rgba(255,118,40,.20),inset 0 1px 0 rgba(255,255,255,.6)}
+ .btn:hover::after,.he-btn:hover::after,.primary-btn:hover::after,.sticky-btn:hover::after,.submit:hover::after,.btn:focus-visible::after,.he-btn:focus-visible::after{transform:rotate(18deg) translateX(420%)}
+ .tabs span:hover,.pill:hover,.meta span:hover,.chips span:hover{transform:translateY(-2px)}
+}
+/* mobile safety */
+@media (max-width:640px){
+ .card,.he-card,.pack,.service,.stat,.he-dash-stat,.gallery,.he-dash-hero{box-shadow:0 10px 28px rgba(38,35,60,.10),0 24px 52px rgba(212,20,90,.10),var(--he-inner)!important}
+ .he-logo{max-width:100%}.he-logo-word{white-space:nowrap}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+ .card:hover,.he-card:hover,.pack:hover,.service:hover,.stat:hover,.he-dash-stat:hover,.tile:hover,.btn:hover,.he-btn:hover{transform:none!important}
+}
 </style></head><body>
 <header class="he-topbar"><div class="he-topbar-in"><span class="he-logo" role="img" aria-label="HarEvent"><img class="he-logo-mark" src="https://harevent-marketplace.vercel.app/logo.png" alt="HarEvent logo" style="width:52px;height:52px;object-fit:cover;object-position:top center;flex:0 0 52px"><span class="he-logo-word">HarEvent</span></span></div></header>
 <main>
